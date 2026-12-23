@@ -1,0 +1,135 @@
+2026-12-22 06:01:47 INFO    Cache warm-up finished
+2026-12-22 06:06:43 WARNING Disk usage at 87%
+2026-12-22 07:01:05 INFO    Server started on port 8080
+2026-12-22 07:45:41 WARNING Memory usage above 80%
+2026-12-22 08:17:51 ERROR   Timeout after 30000ms calling payment-service
+2026-12-22 08:21:17 INFO    Background job 'sync' completed
+2026-12-22 08:24:05 INFO    Background job 'sync' completed
+2026-12-22 08:24:06 INFO    Background job 'sync' completed
+2026-12-22 09:40:53 INFO    Background job 'sync' completed
+2026-12-22 09:54:14 ERROR   Connection to database refused (attempt 2)
+2026-12-22 10:10:34 WARNING Slow query took 2400ms: SELECT * FROM orders
+2026-12-22 10:17:59 INFO    Cache warm-up finished
+2026-12-22 10:44:59 WARNING Disk usage at 87%
+2026-12-22 11:25:17 INFO    Background job 'sync' completed
+2026-12-22 11:27:57 INFO    Background job 'sync' completed
+2026-12-22 11:31:25 ERROR   Unhandled exception in worker thread 7
+2026-12-22 12:09:40 INFO    Health check OK
+2026-12-22 12:24:24 INFO    Request GET /api/users/42 200 in 18ms
+2026-12-22 13:19:53 INFO    Cache warm-up finished
+2026-12-22 13:34:48 INFO    Background job 'sync' completed
+2026-12-22 13:48:10 INFO    Server started on port 8080
+2026-12-22 13:55:00 WARNING Disk usage at 87%
+2026-12-22 14:01:07 ERROR   Failed to process order 9182: invalid SKU 'ABC-123'
+2026-12-22 14:15:56 INFO    Request GET /api/products 200 in 34ms
+2026-12-22 14:31:52 INFO    Request POST /api/orders 201 in 112ms
+2026-12-22 15:00:04 WARNING Disk usage at 87%
+2026-12-22 15:14:04 INFO    Cache warm-up finished
+2026-12-22 15:42:41 INFO    Request GET /api/users/42 200 in 18ms
+2026-12-22 15:57:02 ERROR   Connection to database refused (attempt 1)
+2026-12-22 16:06:15 INFO    Request GET /api/users/42 200 in 18ms
+2026-12-22 16:11:17 INFO    Request GET /api/products 200 in 34ms
+2026-12-22 16:12:06 INFO    Health check OK
+2026-12-22 16:26:29 ERROR   Connection to database refused (attempt 1)
+2026-12-22 17:00:24 INFO    Request GET /api/users/42 200 in 18ms
+2026-12-22 17:30:13 ERROR   Connection to database refused (attempt 1)
+2026-12-22 17:44:46 DEBUG   cache hit key=user:570
+2026-12-22 17:59:48 ERROR   Timeout after 30000ms calling payment-service
+2026-12-22 18:32:05 ERROR   Connection to database refused (attempt 1)
+2026-12-22 18:36:15 INFO    Server started on port 8080
+2026-12-22 18:37:30 INFO    Request POST /api/orders 201 in 112ms
+2026-12-22 18:47:34 INFO    Background job 'sync' completed
+2026-12-22 19:42:45 INFO    User session created
+2026-12-22 19:59:04 INFO    Request GET /api/products 200 in 34ms
+2026-12-22 20:34:45 INFO    Server started on port 8080
+2026-12-22 20:56:15 INFO    Request POST /api/orders 201 in 112ms
+2026-12-22 21:02:00 INFO    Request POST /api/orders 201 in 112ms
+2026-12-22 21:19:59 INFO    Request POST /api/orders 201 in 112ms
+2026-12-22 21:38:13 WARNING Slow query took 2400ms: SELECT * FROM orders
+2026-12-22 21:56:06 WARNING Slow query took 2400ms: SELECT * FROM orders
+2026-12-22 22:10:47 INFO    Health check OK
+2026-12-22 22:34:02 ERROR   Timeout after 30000ms calling payment-service
+2026-12-22T08:45:04Z [INFO] Cache warm-up finished
+2026-12-22T10:53:49Z [WARNING] Slow query took 2400ms: SELECT * FROM orders
+2026-12-22T11:16:08Z [INFO] User session created
+2026-12-22T14:59:34Z [WARNING] Slow query took 2400ms: SELECT * FROM orders
+2026-12-22T15:17:42Z [INFO] Request POST /api/orders 201 in 112ms
+2026-12-22T16:36:30Z [INFO] Request GET /api/users/42 200 in 18ms
+2026-12-22T16:41:06Z [INFO] Background job 'sync' completed
+2026-12-22T21:54:03Z [INFO] Health check OK
+2026-12-23 06:57:22 INFO    Cache warm-up finished
+2026-12-23 07:51:11 ERROR   Connection to database refused (attempt 1)
+2026-12-23 08:17:10 WARNING Disk usage at 87%
+2026-12-23 08:29:22 INFO    Cache warm-up finished
+2026-12-23 09:17:22 INFO    Health check OK
+2026-12-23 09:53:34 INFO    Server started on port 8080
+2026-12-23 10:11:37 DEBUG   cache hit key=user:272
+2026-12-23 10:32:07 INFO    Cache warm-up finished
+2026-12-23 10:38:27 INFO    Background job 'sync' completed
+2026-12-23 10:45:27 INFO    Cache warm-up finished
+2026-12-23 11:07:46 ERROR   Timeout after 30000ms calling payment-service
+2026-12-23 11:42:58 INFO    Background job 'sync' completed
+2026-12-23 12:13:27 WARNING Retry 2/3 for payment gateway
+2026-12-23 12:19:25 INFO    Server started on port 8080
+2026-12-23 12:20:25 WARNING Slow query took 2400ms: SELECT * FROM orders
+2026-12-23 12:42:24 INFO    Request POST /api/orders 201 in 112ms
+2026-12-23 13:09:01 INFO    Request GET /api/users/42 200 in 18ms
+2026-12-23 13:42:05 INFO    Background job 'sync' completed
+2026-12-23 14:29:26 ERROR   Timeout after 30000ms calling payment-service
+2026-12-23 14:44:24 INFO    Cache warm-up finished
+2026-12-23 15:14:11 WARNING Memory usage above 80%
+2026-12-23 16:42:33 DEBUG   cache hit key=user:610
+2026-12-23 17:09:45 INFO    Health check OK
+2026-12-23 17:28:57 INFO    Request GET /api/users/42 200 in 18ms
+2026-12-23 17:33:31 INFO    User session created
+2026-12-23 17:34:05 INFO    Cache warm-up finished
+2026-12-23 17:45:18 INFO    Background job 'sync' completed
+2026-12-23 18:17:27 INFO    Health check OK
+2026-12-23 18:19:48 INFO    Health check OK
+2026-12-23 18:29:26 INFO    Health check OK
+2026-12-23 18:47:34 WARNING Slow query took 2400ms: SELECT * FROM orders
+2026-12-23 19:11:03 INFO    Background job 'sync' completed
+2026-12-23 19:20:21 WARNING Memory usage above 80%
+2026-12-23 19:34:01 ERROR   Timeout after 30000ms calling payment-service
+2026-12-23 20:01:39 INFO    Request POST /api/orders 201 in 112ms
+2026-12-23 20:07:36 DEBUG   cache hit key=user:477
+2026-12-23 20:41:02 WARNING Slow query took 2400ms: SELECT * FROM orders
+2026-12-23 21:36:43 ERROR   Connection to database refused (attempt 2)
+2026-12-23 21:45:12 INFO    Cache warm-up finished
+2026-12-23 22:36:50 INFO    Health check OK
+2026-12-23 22:52:31 INFO    Background job 'sync' completed
+2026-12-23T07:59:21Z [WARNING] Memory usage above 80%
+2026-12-23T08:02:54Z [INFO] Cache warm-up finished
+2026-12-23T12:28:43Z [INFO] Request GET /api/users/42 200 in 18ms
+2026-12-23T13:48:15Z [INFO] Cache warm-up finished
+2026-12-23T15:57:48Z [ERROR] Connection to database refused (attempt 1)
+2026-12-23T16:48:57Z [INFO] Health check OK
+2026-12-23T16:58:54Z [INFO] Request POST /api/orders 201 in 112ms
+2026-12-23T17:48:15Z [ERROR] Failed to process order 9182: invalid SKU 'ABC-123'
+2026-12-23T20:03:22Z [INFO] Request GET /api/products 200 in 34ms
+2026-12-23T20:16:53Z [INFO] Server started on port 8080
+2026-12-23T21:10:38Z [INFO] Request GET /api/products 200 in 34ms
+2026-12-23T22:04:32Z [INFO] Server started on port 8080
+2026-12-23T22:54:43Z [INFO] Request GET /api/products 200 in 34ms
+{"ts": "2026-12-22T08:51:02Z", "level": "warning", "msg": "Disk usage at 87%"}
+{"ts": "2026-12-22T12:32:31Z", "level": "info", "msg": "Server started on port 8080"}
+{"ts": "2026-12-22T13:27:10Z", "level": "info", "msg": "User session created"}
+{"ts": "2026-12-22T13:48:11Z", "level": "info", "msg": "Request GET /api/products 200 in 34ms"}
+{"ts": "2026-12-22T14:30:35Z", "level": "info", "msg": "Health check OK"}
+{"ts": "2026-12-22T17:06:03Z", "level": "info", "msg": "Server started on port 8080"}
+{"ts": "2026-12-22T17:31:09Z", "level": "info", "msg": "Cache warm-up finished"}
+{"ts": "2026-12-22T18:26:42Z", "level": "info", "msg": "Background job 'sync' completed"}
+{"ts": "2026-12-22T18:43:55Z", "level": "info", "msg": "Request GET /api/products 200 in 34ms"}
+{"ts": "2026-12-22T19:42:41Z", "level": "info", "msg": "Background job 'sync' completed"}
+{"ts": "2026-12-22T20:32:16Z", "level": "info", "msg": "Background job 'sync' completed"}
+{"ts": "2026-12-22T21:54:16Z", "level": "info", "msg": "User session created"}
+{"ts": "2026-12-22T22:07:04Z", "level": "debug", "msg": "cache hit key=user:708"}
+{"ts": "2026-12-22T22:27:08Z", "level": "info", "msg": "Background job 'sync' completed"}
+{"ts": "2026-12-23T06:22:49Z", "level": "info", "msg": "Health check OK"}
+{"ts": "2026-12-23T07:59:59Z", "level": "info", "msg": "Request POST /api/orders 201 in 112ms"}
+{"ts": "2026-12-23T09:25:21Z", "level": "info", "msg": "Request GET /api/products 200 in 34ms"}
+{"ts": "2026-12-23T18:48:36Z", "level": "info", "msg": "Server started on port 8080"}
+{"ts": "2026-12-23T18:49:37Z", "level": "debug", "msg": "cache hit key=user:21"}
+{"ts": "2026-12-23T19:01:05Z", "level": "info", "msg": "Request POST /api/orders 201 in 112ms"}
+{"ts": "2026-12-23T19:46:10Z", "level": "error", "msg": "Timeout after 30000ms calling payment-service"}
+{"ts": "2026-12-23T21:10:19Z", "level": "info", "msg": "Server started on port 8080"}
